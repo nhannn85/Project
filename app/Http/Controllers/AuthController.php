@@ -63,6 +63,7 @@ class AuthController extends Controller
         if ($user->role === 'admin' || $user->role === 'editor') {
             return redirect()->route('dashboard');
         }
+        
 
         // Default: customer goes to storefront
         return redirect()->route('home');
