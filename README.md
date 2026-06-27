@@ -39,7 +39,7 @@ composer require laravel/boost --dev
 php artisan boost:install
 ```
 
-php artisan server
+php artisan serve
 
 
 Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.

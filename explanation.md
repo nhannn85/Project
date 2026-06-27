@@ -1,3 +1,7 @@
+admin@gmail.com/password
+editor@gmail.com/passsword
+khachang@gmail.com/pasword
+
 # Fruit Commerce — Giải thích chi tiết flow dự án
 
 > Ứng dụng thương mại điện tử bán trái cây xây dựng trên **Laravel 13** (PHP 8.3+),
