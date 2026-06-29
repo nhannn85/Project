@@ -1,6 +1,6 @@
 admin@gmail.com/password
 editor@gmail.com/passsword
-khachang@gmail.com/pasword
+khachang@gmail.com/password
 
 # Fruit Commerce — Giải thích chi tiết flow dự án
 
